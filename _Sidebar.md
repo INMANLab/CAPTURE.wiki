@@ -1,13 +1,13 @@
-# CAPTURE Wiki
+## CAPTURE Wiki Contents
 
-## Home
-[Project Overview](Home)
+### Home
+* [Project Overview](Home)
 
-## Visualization
-[MATLAB GUIs](https://github.com/INMANLab/CAPTURE/tree/main/Analysis/Matlab%20Version/Tyler%20GUI#instructions-for-guis)  
+### Visualization
+* [MATLAB GUIs](https://github.com/INMANLab/CAPTURE/tree/main/Analysis/Matlab%20Version/Tyler%20GUI#instructions-for-guis)  
 
-## Analysis
+### Analysis
 
 
-## Appendix
-[Glossary](Glossary)  
+### Appendix
+* [Glossary](Glossary)  
