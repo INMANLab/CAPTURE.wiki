@@ -1,0 +1,1 @@
+Welcome to the CAPTURE Project wiki. This repo provides a framework for multimodal data analysis, housing a collection of pipelines and GUIs for preprocessing, analyzing, and visualizing heterogeneous datasets collected from human subjects. 
